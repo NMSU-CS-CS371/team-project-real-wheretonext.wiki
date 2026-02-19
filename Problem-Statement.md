@@ -1,6 +1,3 @@
-# Problem Statement
-
-
 ## Define Your Core
 ### The core of WhereToNext? Is turning confusing, unorganized travel information into a single, easy to use website that has everything in one place. Unlike other websites that focus only on flights, hotels, or activities, WhereToNext? allows travelers to plan their days efficiently, compare prices and ratings, and stay within their budget, making it easier to make informed decisions without stress. 
 
