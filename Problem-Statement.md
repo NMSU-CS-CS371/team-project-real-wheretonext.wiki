@@ -9,7 +9,7 @@
 ## Why it’s better
 ### WhereToNext? stands out because it brings every part of travel planning into one organized space. Instead of switching between different websites to compare flights, hotels, restaurants, and activities, users can view everything in one clear place.
 
-### Users can:
+Users can:
 See their entire trip in one place, organized by day with selected flights, lodging, and activities.
 Compare options easily with clear price and rating information.
 Stay within their budget by viewing costs before making selections.
