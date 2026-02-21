@@ -17,3 +17,8 @@ WhereToNext? makes planning faster, simpler, and more organized, helping travele
 
 ## Minimum Viable Product (V1.0)
 ### The Minimum Viable Product of WhereToNext? will allow users to select a city and travel dates, browse flights, hotels, and activities, and generate a basic organized itinerary. The MVP will focus on clear organization, budget visibility, and simple daily trip planning.
+
+## Value Proposition of WhereToNext
+### hi
+
+  
