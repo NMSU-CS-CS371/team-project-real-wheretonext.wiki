@@ -19,6 +19,11 @@ WhereToNext? makes planning faster, simpler, and more organized, helping travele
 ### The Minimum Viable Product of WhereToNext? will allow users to select a city and travel dates, browse flights, hotels, and activities, and generate a basic organized itinerary. The MVP will focus on clear organization, budget visibility, and simple daily trip planning.
 
 ## Value Proposition of WhereToNext
-### hi
+### Time Savings
+WhereToNext?’s primary quantified value lies in helping travelers plan trips more efficiently, affordably, and with less stress. Traditional trip planning can take between five to ten or more hours of research across multiple platforms while comparing flights, accommodations, activities, and reservations. WhereToNext? streamlines this process by consolidating all options into one structured platform, reducing planning time to under one to two hours. This allows travelers to spend less time searching and more time enjoying their experience
+
+### Organization Efficiency
+WhereToNext helps travelers manage important trip details such as reservations, flights, and booking information by storing everything in one centralized location. Keeping all travel information organized in a single place allows travelers to stay on track and significantly reduces the risk of forgotten plans, missed reservations, and scheduling conflicts.
+
 
   
