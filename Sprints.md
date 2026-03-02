@@ -21,14 +21,18 @@ Completed Issues:
 * Issue Name – ___ points
 
 Team Performance
-Member Name: Description of contribution – ___%
 
 Member Name: Description of contribution – ___%
 
 Member Name: Description of contribution – ___%
+
+Member Name: Description of contribution – ___%
+
 Total Contribution: 100%
 
 Sprint Reflection
 What went well:
+
 What did not go well:
+
 Changes for Next Sprint:
