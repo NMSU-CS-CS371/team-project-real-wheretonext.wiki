@@ -1,44 +1,58 @@
-#Sprint 1
-Start Date: 
-End Date: 
+# Sprint 1
 
-##Sprint Goals
+**Start Date:**  
+**End Date:**  
 
-* 
+---
 
-* 
+## Sprint Goals
 
-* 
+-  
+-  
+-  
 
-##Sprint Scrum Master
-Name:
+---
 
-##Sprint Technical Lead
-Name:
+## Sprint Scrum Master
 
-##Sprint Velocity
-Total Story Points Completed:
-Completed Issues:
-* Issue Name – ___ points
-* Issue Name – ___ points
-* Issue Name – ___ points
+**Name:**  
 
-##Team Performance
+---
 
-Member Name: Description of contribution – ___%
+## Sprint Technical Lead
 
-Member Name: Description of contribution – ___%
+**Name:**  
 
-Member Name: Description of contribution – ___%
+---
 
-Total Contribution: 100%
+## Sprint Velocity
 
+**Total Story Points Completed:**  
 
+**Completed Issues:**
+- Issue Name – ___ points  
+- Issue Name – ___ points  
+- Issue Name – ___ points  
 
-##Sprint Reflection
+---
 
-What went well:
+## Team Performance
 
-What did not go well:
+- **Member Name:** Description of contribution – ___%  
+- **Member Name:** Description of contribution – ___%  
+- **Member Name:** Description of contribution – ___%  
 
-Changes for Next Sprint:
+**Total Contribution:** 100%
+
+---
+
+## Sprint Reflection
+
+### What went well:
+-  
+
+### What did not go well:
+-  
+
+### Changes for Next Sprint:
+-  
