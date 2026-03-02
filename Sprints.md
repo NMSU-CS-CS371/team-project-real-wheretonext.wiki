@@ -22,7 +22,9 @@ Completed Issues:
 
 Team Performance
 Member Name: Description of contribution – ___%
+
 Member Name: Description of contribution – ___%
+
 Member Name: Description of contribution – ___%
 Total Contribution: 100%
 
