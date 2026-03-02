@@ -3,7 +3,6 @@
 **Start Date:**  
 **End Date:**  
 
----
 
 ## Sprint Goals
 
@@ -11,19 +10,16 @@
 -  
 -  
 
----
 
 ## Sprint Scrum Master
 
 **Name:**  
 
----
 
 ## Sprint Technical Lead
 
 **Name:**  
 
----
 
 ## Sprint Velocity
 
@@ -34,7 +30,6 @@
 - Issue Name – ___ points  
 - Issue Name – ___ points  
 
----
 
 ## Team Performance
 
@@ -44,7 +39,6 @@
 
 **Total Contribution:** 100%
 
----
 
 ## Sprint Reflection
 
