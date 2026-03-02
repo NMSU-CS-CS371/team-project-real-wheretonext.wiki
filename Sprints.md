@@ -1,26 +1,29 @@
-Sprint 1
+#Sprint 1
 Start Date: 
 End Date: 
 
-Sprint Goals
-* 
-* 
+##Sprint Goals
+
 * 
 
-Sprint Scrum Master
+* 
+
+* 
+
+##Sprint Scrum Master
 Name:
 
-Sprint Technical Lead
+##Sprint Technical Lead
 Name:
 
-Sprint Velocity
+##Sprint Velocity
 Total Story Points Completed:
 Completed Issues:
 * Issue Name – ___ points
 * Issue Name – ___ points
 * Issue Name – ___ points
 
-Team Performance
+##Team Performance
 
 Member Name: Description of contribution – ___%
 
@@ -32,7 +35,7 @@ Total Contribution: 100%
 
 
 
-Sprint Reflection
+##Sprint Reflection
 
 What went well:
 
