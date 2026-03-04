@@ -9,7 +9,8 @@
  **Project Foundation:** 
  Created GitHub repository, configured initial folder structure for scalability (Separating source files, documentation, and configuration files).
 
-**Users Stories Page:**  
+**Users Stories Page:**
+The team created a dedicated User Stories page that outlines the functional requirements of the system from the user’s perspective and defines the core features of the WhereToNext app.
 
 
 ## Sprint Scrum Master
