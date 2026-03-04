@@ -18,7 +18,7 @@ The WhereToNext team integrated the Yelp API into the application and implemente
 
 ## Sprint Scrum Master
 
-**Name:**  Jojan, Benjamin
+**Name:** Benjamin
 
 
 ## Sprint Technical Lead
