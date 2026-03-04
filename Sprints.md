@@ -6,7 +6,7 @@
 
 ## Sprint Goals
 
--  
+-  Completed
 -  
 -  
 
