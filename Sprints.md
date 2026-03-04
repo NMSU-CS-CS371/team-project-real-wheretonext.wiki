@@ -7,8 +7,7 @@
 ## Sprint Goals
 
  **Project Foundation:** 
- Created GitHub repository
- Configured initial folder structure for scalability (Separating source files, documentation, and configuration files).
+ Created GitHub repository, configured initial folder structure for scalability (Separating source files, documentation, and configuration files).
 
 **Users Stories Page:**  
 
