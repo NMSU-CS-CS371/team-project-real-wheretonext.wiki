@@ -12,6 +12,9 @@
 **Users Stories Page:**
 The team created a dedicated User Stories page that outlines the functional requirements of the system from the user’s perspective and defines the core features of the WhereToNext app.
 
+**Technical Implementation:**
+The WhereToNext team integrated the Yelp API into the application and implemented a working main method that accepts users input. After users input main sends a request to the API and successfully retrieves and displays location business and location data with proper authentication and data retrieval.
+
 
 ## Sprint Scrum Master
 
