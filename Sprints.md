@@ -55,5 +55,4 @@ The WhereToNext team integrated the Yelp API into the application and implemente
 
 ### Changes for Next Sprint:
 -  Break down technical tasks into smaller subtasks for more accurate time estimation.
-
-Discuss task expectations and potential challenges together as a team before starting development.
+-  Discuss task expectations and potential challenges together as a team before starting development.
