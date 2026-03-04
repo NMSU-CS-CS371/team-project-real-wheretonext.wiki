@@ -7,7 +7,9 @@
 ## Sprint Goals
 
 -  Project Foundation 
-> hi
+* Created GitHub repository
+* Configured initial folder structure for scalability (Separating source files, documentation, and configuration files).
+
 -  
 -  
 
