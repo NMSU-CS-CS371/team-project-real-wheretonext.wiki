@@ -18,12 +18,12 @@ The WhereToNext team integrated the Yelp API into the application and implemente
 
 ## Sprint Scrum Master
 
-**Name:**  
+**Name:**  Jojan, Benjamin
 
 
 ## Sprint Technical Lead
 
-**Name:**  
+**Name:**  Peyton 
 
 
 ## Sprint Velocity
@@ -31,16 +31,16 @@ The WhereToNext team integrated the Yelp API into the application and implemente
 **Total Story Points Completed:**  
 
 **Completed Issues:**
-- Issue Name – ___ points  
-- Issue Name – ___ points  
-- Issue Name – ___ points  
+- Get API access – 1 Hour  
+- Parsing JSON file – 3 Hour  
+- UML Diagram – 1 Hour  
 
 
 ## Team Performance
 
-- **Member Name:** Description of contribution – ___%  
-- **Member Name:** Description of contribution – ___%  
-- **Member Name:** Description of contribution – ___%  
+- **Peyton:** Contributed on retrieving Yelps API  – ___%  
+- **Benjamin:** Description of contribution – ___%  
+- **Jojan:** Description of contribution – ___%  
 
 **Total Contribution:** 100%
 
