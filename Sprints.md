@@ -38,9 +38,9 @@ The WhereToNext team integrated the Yelp API into the application and implemente
 
 ## Team Performance
 
-- **Peyton:** Contributed on retrieving Yelps API  – ___%  
-- **Benjamin:** Description of contribution – ___%  
-- **Jojan:** Description of contribution – ___%  
+- **Peyton:** Contributed on retrieving Yelps API and helped make Wiki page  – 33%  
+- **Benjamin:** Contributed on retrieving Yelps API and helped make Wiki page – 33%  
+- **Jojan:** Contributed on retrieving Yelps API and helped make Wiki page – 33%  
 
 **Total Contribution:** 100%
 
