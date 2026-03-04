@@ -48,10 +48,12 @@ The WhereToNext team integrated the Yelp API into the application and implemente
 ## Sprint Reflection
 
 ### What went well:
--  
+-  The team successfully integrated the Yelp API which was a crucial step for our project, we also verified authentication and data retrieval.
 
 ### What did not go well:
--  
+-  Initial API setup took longer than expected due to configuration and debugging issues.
 
 ### Changes for Next Sprint:
--  
+-  Break down technical tasks into smaller subtasks for more accurate time estimation.
+
+Discuss task expectations and potential challenges together as a team before starting development.
