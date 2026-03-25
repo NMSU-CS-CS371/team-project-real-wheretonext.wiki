@@ -83,9 +83,9 @@ The WhereToNext team integrated the Yelp API into the application and implemente
 **Total Story Points Completed:**  
 
 **Completed Issues:**
-Issue #3 - Upgrade searching algorithm
-Issue #4 - Menu options
-Issue #4 - Add user interface
+- Issue #3 - Upgrade searching algorithm
+- Issue #4 - Menu options
+- Issue #4 - Add user interface
 
 ## Team Performance
 
