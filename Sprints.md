@@ -56,3 +56,48 @@ The WhereToNext team integrated the Yelp API into the application and implemente
 ### Changes for Next Sprint:
 -  Break down technical tasks into smaller subtasks for more accurate time estimation.
 -  Discuss task expectations and potential challenges together as a team before starting development.
+
+
+
+# Sprint 2
+
+**Start Date:**  March 4, 2026
+**End Date:**   March 25, 2026
+
+
+## Sprint Goals
+
+
+## Sprint Scrum Master
+
+**Name:** Benjamin
+
+
+## Sprint Technical Lead
+
+**Name:**  Peyton 
+
+
+## Sprint Velocity
+
+**Total Story Points Completed:**  
+
+**Completed Issues:**
+
+
+## Team Performance
+
+- **Peyton:**   – 33%  
+- **Benjamin:**  – 33%  
+- **Jojan:**  – 33%  
+
+**Total Contribution:** 100%
+
+
+## Sprint Reflection
+
+### What went well:
+
+### What did not go well:
+
+### Changes for Next Sprint:
