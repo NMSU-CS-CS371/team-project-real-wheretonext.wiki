@@ -74,9 +74,7 @@ The WhereToNext team integrated the Yelp API into the application and implemente
 - Scrum Master: Benjamin
 - Technical Lead: Peyton 
 
-## Sprint Velocity
-
-**Total Story Points Completed:**  
+## Sprint Velocity 
 
 **Completed Issues:**
 - Issue #3 - Upgrade searching algorithm
