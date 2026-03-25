@@ -66,17 +66,13 @@ The WhereToNext team integrated the Yelp API into the application and implemente
 
 
 ## Sprint Goals
-- Add a user interface, upgrade searching algorithm, and add menu options. 
+- Implement a user interface for WhereToNext.
+- Upgrade the search algorithm for faster and more accurate results.
+- Add menu options for enhanced usability.
 
-## Sprint Scrum Master
-
-**Name:** Benjamin
-
-
-## Sprint Technical Lead
-
-**Name:**  Peyton 
-
+## Sprint Roles
+- Scrum Master: Benjamin
+- Technical Lead: Peyton 
 
 ## Sprint Velocity
 
