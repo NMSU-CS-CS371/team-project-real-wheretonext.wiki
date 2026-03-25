@@ -66,7 +66,7 @@ The WhereToNext team integrated the Yelp API into the application and implemente
 
 
 ## Sprint Goals
-
+- Add a user interface, upgrade searching algorithm, and add menu options. 
 
 ## Sprint Scrum Master
 
@@ -83,13 +83,15 @@ The WhereToNext team integrated the Yelp API into the application and implemente
 **Total Story Points Completed:**  
 
 **Completed Issues:**
-
+Issue #3 - Upgrade searching algorithm
+Issue #4 - Menu options
+Issue #4 - Add user interface
 
 ## Team Performance
 
-- **Peyton:**   – 33%  
-- **Benjamin:**  – 33%  
-- **Jojan:**  – 33%  
+- **Peyton:** Contributed on creating user interface and upgraded searching algorithm – 33%  
+- **Benjamin:** Contributed on creating user interface and upgraded searching algorithm – 33%  
+- **Jojan:** Contributed on creating user interface and upgraded searching algorithm – 33%  
 
 **Total Contribution:** 100%
 
@@ -97,7 +99,10 @@ The WhereToNext team integrated the Yelp API into the application and implemente
 ## Sprint Reflection
 
 ### What went well:
+- The team successfully added a working user interface with upgraded searching algorithm and menu options. 
 
 ### What did not go well:
+- The API subscription expired and had to get a new subscription.
 
 ### Changes for Next Sprint:
+- Give the user interface more personality, make interactive buttons, and make the enter button work.  
