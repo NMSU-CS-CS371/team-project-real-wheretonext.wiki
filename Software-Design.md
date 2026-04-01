@@ -1,7 +1,7 @@
 <img width="697" height="761" alt="Screenshot 2026-04-01 at 2 48 57 PM" src="https://github.com/user-attachments/assets/6a80504c-afae-4a89-be87-8d037e0bee4c" />
 
 
-#Software Design
+# Software Design
 WhereToNext is a Java Swing desktop app that searches the Yelp API for hotels, restaurants, and events in a given city. It is built around five classes.
 
 WhereToNextUI is the main window and the entry point of the app. It builds the input form, handles the search button, and kicks off the search process. There is only ever one instance of it.
