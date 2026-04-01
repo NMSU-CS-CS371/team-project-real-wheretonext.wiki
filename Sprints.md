@@ -28,7 +28,7 @@ The WhereToNext team integrated the Yelp API into the application and implemente
 
 ## Sprint Velocity
 
-**Total Story Points Completed:**  
+**Total Story Points Completed: 4pt**  
 
 **Completed Issues:**
 - Get API access – 1 Hour  
@@ -75,11 +75,11 @@ The WhereToNext team integrated the Yelp API into the application and implemente
 - Technical Lead: Peyton 
 
 ## Sprint Velocity 
-
+**Total Story Points Completed: 8 pt** 
 **Completed Issues:**
-- Issue #3 - Upgrade searching algorithm
-- Issue #4 - Menu options
-- Issue #4 - Add user interface
+- Issue #3 - Upgrade searching algorithm: 2 hours
+- Issue #4 - Menu options: 2 hours
+- Issue #4 - Add user interface: 4 hours
 
 ## Team Performance
 
