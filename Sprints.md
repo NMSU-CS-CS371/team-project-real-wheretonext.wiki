@@ -31,9 +31,9 @@ The WhereToNext team integrated the Yelp API into the application and implemente
 **Total Story Points Completed: 4pt**  
 
 **Completed Issues:**
-- Get API access – 1 Hour  
-- Parsing JSON file – 3 Hour  
-- UML Diagram – 1 Hour  
+- Get API access – 1pt  
+- Parsing JSON file – 3pt 
+- UML Diagram – 1pt 
 
 
 ## Team Performance
@@ -77,9 +77,9 @@ The WhereToNext team integrated the Yelp API into the application and implemente
 ## Sprint Velocity 
 **Total Story Points Completed: 8 pt** 
 **Completed Issues:**
-- Issue #3 - Upgrade searching algorithm: 2 hours
-- Issue #4 - Menu options: 2 hours
-- Issue #4 - Add user interface: 4 hours
+- Issue #3 - Upgrade searching algorithm: 2pt
+- Issue #4 - Menu options: 2pt
+- Issue #4 - Add user interface: 4pt
 
 ## Team Performance
 
@@ -124,11 +124,11 @@ The WhereToNext team integrated the Yelp API into the application and implemente
 ## Sprint Velocity 
 **Total Story Points Completed: 16 pt** 
 **Completed Issues:**
-- Issue #5 - Add User Interface: 5 hours
-- Issue #6 - Enter and Back Button: 2 hours
-- Issue #7 - Action buttons for each business: 5 hours
-- Issue #8 - Add background photos: 2 hours
-- Issue #9 - Add business photos: 2 hours
+- Issue #5 - Add User Interface: 5pt
+- Issue #6 - Enter and Back Button: 2pt
+- Issue #7 - Action buttons for each business: 5pt
+- Issue #8 - Add background photos: 2pt
+- Issue #9 - Add business photos: 2pt
 
 ## Team Performance
 
@@ -142,7 +142,7 @@ The WhereToNext team integrated the Yelp API into the application and implemente
 ## Sprint Reflection
 
 ### What went well:
-- The team successfully added a working action buttons for each business with visual pictures of what that business has to offer. 
+- The team successfully added working action buttons for each business with visual pictures of what that business has to offer. 
 
 ### What did not go well:
 - Some of the titles in the results page are not centered.
