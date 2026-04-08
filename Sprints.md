@@ -99,4 +99,53 @@ The WhereToNext team integrated the Yelp API into the application and implemente
 - The API subscription expired and had to get a new subscription.
 
 ### Changes for Next Sprint:
-- Give the user interface more personality, make interactive buttons, and make the enter button work.  
+- Give the user interface more personality, make interactive buttons, and make the enter button work. 
+
+
+
+
+
+# Sprint 3
+
+**Start Date:**  March 25, 2026
+**End Date:**   April 8, 2026
+
+
+## Sprint Goals
+- Implement action buttons for each business with descriptions. 
+- Upgrade the GUI and add more character.
+- Add pictures of each business.
+- Implement back buttons for each page. 
+
+## Sprint Roles
+- Scrum Master: Benjamin
+- Technical Lead: Peyton 
+
+## Sprint Velocity 
+**Total Story Points Completed: 16 pt** 
+**Completed Issues:**
+- Issue #5 - Add User Interface: 5 hours
+- Issue #6 - Enter and Back Button: 2 hours
+- Issue #7 - Action buttons for each business: 5 hours
+- Issue #8 - Add background photos: 2 hours
+- Issue #9 - Add business photos: 2 hours
+
+## Team Performance
+
+- **Peyton:** Contributed on User Interface and action buttons – 33%  
+- **Benjamin:** Contributed on background photos and enter/back buttons – 33%  
+- **Jojan:** Contributed on business photos and User Interface – 33%  
+
+**Total Contribution:** 100%
+
+
+## Sprint Reflection
+
+### What went well:
+- The team successfully added a working action buttons for each business with visual pictures of what that business has to offer. 
+
+### What did not go well:
+- Some of the titles in the results page are not centered.
+
+### Changes for Next Sprint:
+- Make a fully designed itinerary page and add check boxes to the description parts of the businesses.   
