@@ -149,3 +149,52 @@ The WhereToNext team integrated the Yelp API into the application and implemente
 
 ### Changes for Next Sprint:
 - Make a fully designed itinerary page and add check boxes to the description parts of the businesses.   
+
+
+
+
+
+# Sprint 4
+
+**Start Date:**  April 8, 2026
+**End Date:**   April 22, 2026
+
+
+## Sprint Goals
+- Implement action buttons for each business with descriptions. 
+- Upgrade the GUI and add more character.
+- Add pictures of each business.
+- Implement back buttons for each page. 
+
+## Sprint Roles
+- Scrum Master: Benjamin
+- Technical Lead: Peyton 
+
+## Sprint Velocity 
+**Total Story Points Completed: 10 pt** 
+**Completed Issues:**
+- Issue #16 - Create an Itinerary page: 5pt
+- Issue #17 - Add the option to add the business to the itinerary page: 2pt
+- Issue #18 - Fix the scroll speed on results page: 1pt
+- Issue #19 - Fix format of the results page and add background photo: 2pt
+
+## Team Performance
+
+- **Peyton:** Contributed on creation of the itinerary page – 33%  
+- **Benjamin:** Contributed on itinerary page, format of result page, and scroll speed – 33%  
+- **Jojan:** Contributed on results page,and creation of itinerary page– 33%  
+
+**Total Contribution:** 100%
+
+
+## Sprint Reflection
+
+### What went well:
+- The team successfully added working itinerary page, with the option to add businesses to the page. 
+- Fixed the scrolling issue we had.
+
+### What did not go well:
+- Team was very busy with midterm exams during this sprint, so productivity was lower then expected. 
+
+### Changes for Next Sprint:
+- For the final sprint we plan on final testing, add a budget option, organize the itinerary page with days, and finishing touches to the program.
