@@ -13,3 +13,7 @@
 **SearchController** fetches all the information for the selected city. When the user hits search, it takes the city and selected categories, calls YelpApiClient for each one, filters out businesses with too few reviews, and formats the results.
 
 **ResultsPanel** displays the formatted results in a scrollable text area.
+
+**BusinessDetailsPage** opens in a separate window when the user clicks a business name. Shows the full business image, rating, address, phone, price range, and category. Opened from both ResultsPanel and ItineraryPage.
+
+**ItineraryPage** shows all saved businesses organized by day in a column layout. Each day gets its own color-coded column. Supports removing individual entries, clearing all, and generating a printable HTML itinerary file.
