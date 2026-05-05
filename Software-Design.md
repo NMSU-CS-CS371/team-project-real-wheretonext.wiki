@@ -16,4 +16,4 @@
 
 **BusinessDetailsPage** opens in a separate window when the user clicks a business name. Shows the full business image, rating, address, phone, price range, and category. Opened from both ResultsPanel and ItineraryPage.
 
-**ItineraryPage** shows all saved businesses organized by day in a column layout. Each day gets its own color-coded column. Supports removing individual entries, clearing all, and generating a printable HTML itinerary file.
+**ItineraryPage** shows all saved businesses organized by day in a column layout. Each day gets its own color-coded column. Supports removing individual entries and clearing all.
