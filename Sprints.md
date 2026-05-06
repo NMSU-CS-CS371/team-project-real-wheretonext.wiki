@@ -198,3 +198,48 @@ The WhereToNext team integrated the Yelp API into the application and implemente
 
 ### Changes for Next Sprint:
 - For the final sprint we plan on final testing, add a budget option, organize the itinerary page with days, and finishing touches to the program.
+
+
+
+# Final Sprint 
+
+**Start Date:**  April 22, 2026
+**End Date:**   May 6, 2026
+
+
+## Sprint Goals
+- Add a days option to organize the itinerary by day.
+- Make businesses clickable on the results page.
+- Add better details for each business.
+- Finalize and polish the overall app.
+
+## Sprint Roles
+- Scrum Master: Benjamin
+- Technical Lead: Peyton 
+
+## Sprint Velocity 
+**Total Story Points Completed: 10 pt** 
+**Completed Issues:**
+- Issue #25 - Itinerary organization: 3pt
+- Issue #26 - Clickable business buttons on results page: 2pt
+- Issue #27 - Add button for itinerary on results page: 2pt
+- Issue #28 - Days option on main page: 1pt
+- Issue #30 - Better details for businesses: 2pt
+
+## Team Performance
+
+- **Peyton:** Contributed on clickable buttons, days option, and business details – 33%  
+- **Benjamin:** Contributed on itinerary organization and results page button – 33%  
+- **Jojan:** Contributed on itinerary organization and business details – 33%  
+
+**Total Contribution:** 100%
+
+
+## Sprint Reflection
+
+### What went well:
+- Successfully wrapped up remaining features and polished the app for final presentation.
+- Itinerary page now organized by days as planned.
+
+### What did not go well:
+- Some features took longer than expected to finish. 
