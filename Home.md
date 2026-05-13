@@ -6,4 +6,4 @@
 ## Who is it for?
 ### WhereToNext? is accessible for all users, but it is primarily designed for budget travelers, college students, and travelers looking for affordable travel options. WhereToNext? focuses on helping travelers explore cities across the United States and receive recommendations that will help them travel without the fear of overspending. The end user for this system needs a way to plan a trip and quickly access saved information.
 
-(https://github.com/NMSU-CS-CS371/team-project-real-wheretonext/wiki/Domain-Model)[Domain-Model]
+(https://github.com/NMSU-CS-CS371/team-project-real-wheretonext/wiki/Domain-Model) [Domain-Model]
