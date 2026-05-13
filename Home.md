@@ -5,8 +5,6 @@
 - Jojan
 - Benjamin
 
-# About the Project
-
 ## What is WhereToNext?
 WhereToNext? is a digital travel planner designed to organize travel and event information in one convenient place. Traveling can quickly become stressful when managing flights, hotels, restaurants, and activities across multiple apps and websites. WhereToNext? simplifies the process by bringing everything together into a clean and easy-to-follow itinerary.
 
