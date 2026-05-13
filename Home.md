@@ -9,3 +9,4 @@
 [Domain-Model](https://github.com/NMSU-CS-CS371/team-project-real-wheretonext/wiki/Domain-Model)
 [Non-functional requirements](https://github.com/NMSU-CS-CS371/team-project-real-wheretonext/wiki/Non%E2%80%90functional-requirements)
 [Problem Statement](https://github.com/NMSU-CS-CS371/team-project-real-wheretonext/wiki/Problem-Statement)
+[Software-Design](https://github.com/NMSU-CS-CS371/team-project-real-wheretonext/wiki/Software-Design)
