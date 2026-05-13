@@ -4,11 +4,12 @@
 - Any standard computer (laptop or desktop)
 - Internet connection for API requests
 
-## 2. Security
-#### WhereToNext application interacts with external API and handles user input.
-- Yelp API key (must be kept private not hard coded) 
-- Validate and sanitize  user input to prevent issues
-- Malicious or unexpected user input
+## 2. Visual Design
+#### The application should look clean, simple, and welcoming to all users.
+- Consistent color scheme and font throughout the app
+- Background images to give the app a travel feel
+- Business cards should display images, ratings, and details in a clear layout
+- Tabs and buttons should be easy to read and visually distinct
 
 ## 3. Performance
 #### This system should provide a smooth and responsive experience for users.
