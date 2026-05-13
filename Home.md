@@ -47,4 +47,4 @@ The application focuses on helping users explore cities across the world while s
 
 ## Development
 - [Sprints](https://github.com/NMSU-CS-CS371/team-project-real-wheretonext/wiki/Sprints)
-- [Verification-and-Validation](https://github.com/NMSU-CS-CS371/team-project-real-wheretonext/wiki/Verification-and-Validation)
+- [Verification and Validation](https://github.com/NMSU-CS-CS371/team-project-real-wheretonext/wiki/Verification-and-Validation)
